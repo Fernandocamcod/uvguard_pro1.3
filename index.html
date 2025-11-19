@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UV Guard Pro - Sistema de Monitoreo UV</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/593984001305?text=Hola,%20estoy%20interesado%20en%20UV%20Guard%20Pro%20de%20$49" 
+       class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="logo-image">
+                    <img src="images/logo mahanaym.jpg" alt="Logo MAHANAYM" class="logo-img">
+                </div>
+                <div class="logo-text">
+                    <h1>UV Guard Pro</h1>
+                    <p class="subtitle">Sistema Inteligente de Monitoreo UV</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav class="nav">
+        <div class="container nav-container">
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#objetivos" class="nav-link">Objetivos</a></li>
+                <li><a href="#funcionamiento" class="nav-link">Funcionamiento</a></li>
+                <li><a href="#componentes" class="nav-link">Componentes</a></li>
+                <li><a href="#publico" class="nav-link">Público Objetivo</a></li>
+                <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+                <li><a href="#pedidos" class="nav-link">Solicitar</a></li>
+            </ul>
+            <button class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Sección de Inicio -->
+            <section id="inicio" class="section active">
+                <div class="hero">
+                    <div class="hero-content">
+                        <h2>Combatiendo el Cáncer de Piel en Ecuador</h2>
+                        <p class="hero-description">
+                            En la línea equinoccial, Ecuador enfrenta niveles extremos de radiación UV. 
+                            <strong>UV Guard Pro</strong> es la solución tecnológica accesible que monitorea, 
+                            alerta y protege a la población del cáncer de piel.
+                        </p>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <div class="stat-number">+2.500</div>
+                                <div class="stat-text">casos nuevos de cáncer de piel cada año</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">85%</div>
+                                <div class="stat-text">de casos son prevenibles con protección UV</div>
+                            </div>
+                        </div>
+                        <div class="hero-features">
+                            <div class="feature">
+                                <i class="fas fa-sun"></i>
+                                <span>Monitoreo UV en tiempo real</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-bell"></i>
+                                <span>Alertas automáticas</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fab fa-telegram"></i>
+                                <span>Notificaciones por Telegram</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="device-mockup">
+                            <div class="device-screen">
+                                <div class="screen-content">
+                                    <div class="uv-reading">
+                                        <span class="uv-value">UV: 11</span>
+                                        <span class="uv-level extreme">EXTREMO</span>
+                                    </div>
+                                    <div class="temp-reading">
+                                        <span class="temp-value">28°C</span>
+                                        <span class="humidity-value">65% H</span>
+                                    </div>
+                                    <div class="location">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>Ecuador - Línea Equinoccial</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prototipo Section -->
+                <div class="prototype-section">
+                    <h2 class="prototype-title">Tecnología al Servicio de la Salud</h2>
+                    <div class="prototype-grid">
+                        <div class="prototype-card">
+                            <img src="images/uvpro1.jpg" alt="Prototipo UV Guard Pro" class="prototype-image">
+                            <div class="prototype-info">
+                                <h3>Prototipo Funcional</h3>
+                                <p>Sistema UV Guard Pro en funcionamiento con sensores especializados</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Objetivos -->
+            <section id="objetivos" class="section">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-bullseye"></i>
+                        <h2>Objetivo General</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="objective-general">
+                            <p>
+                                <strong>Desarrollar un sistema automatizado de monitoreo ambiental en tiempo real</strong> 
+                                que mida los niveles de radiación ultravioleta (UV), temperatura y humedad, integrando 
+                                alertas vía Telegram, visualización local en LCD y configuración remota mediante WiFi, 
+                                con el fin de promover la prevención y protección solar en la población ecuatoriana.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-list-ol"></i>
+                        <h2>Objetivos Específicos</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="objectives-grid">
+                            <div class="objective-item">
+                                <div class="objective-number">1</div>
+                                <div class="objective-text">
+                                    <h3>Diseño e Implementación de Módulo de Sensores</h3>
+                                    <p>Diseñar e implementar un módulo de sensores que permita la captura precisa de datos ambientales 
+                                    utilizando ESP8266, sensor UV ML8511 y sensor DHT11.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="objective-item">
+                                <div class="objective-number">2</div>
+                                <div class="objective-text">
+                                    <h3>Sistema de Notificaciones y Visualización</h3>
+                                    <p>Integrar un sistema de notificaciones que envíe reportes vía Telegram y muestre información 
+                                    en pantalla LCD con indicadores LED de riesgo.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="objective-item">
+                                <div class="objective-number">3</div>
+                                <div class="objective-text">
+                                    <h3>Configuración WiFi vía Access Point</h3>
+                                    <p>Implementar configuración WiFi mediante Access Point para fácil despliegue en diferentes entornos 
+                                    sin necesidad de reprogramación.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Funcionamiento -->
+            <section id="funcionamiento" class="section">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-cogs"></i>
+                        <h2>¿Cómo Funciona el Sistema?</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="workflow">
+                            <div class="workflow-step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h3>Detección de Datos Ambientales</h3>
+                                    <p>El sistema captura continuamente datos de radiación UV, temperatura y humedad mediante sensores especializados.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="workflow-step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h3>Procesamiento y Clasificación</h3>
+                                    <p>Los datos son procesados y clasificados según niveles de riesgo establecidos por estándares internacionales.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="workflow-step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h3>Visualización y Notificaciones</h3>
+                                    <p>La información se muestra en pantalla LCD y se envían alertas automáticas vía Telegram.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="workflow-step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h3>Configuración Remota</h3>
+                                    <p>El sistema permite configuración WiFi mediante Access Point para fácil despliegue.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Componentes -->
+<section id="componentes" class="section">
+    <div class="card">
+        <div class="card-header">
+            <i class="fas fa-microchip"></i>
+            <h2>Componentes del Sistema</h2>
+        </div>
+        <div class="card-content">
+            <div class="components-grid">
+                <div class="component-item">
+                    <div class="component-image">
+                        <img src="images/sp8266 d1.jpg" alt="ESP8266 NodeMCU" class="component-img">
+                    </div>
+                    <div class="component-info">
+                        <h3>ESP8266 NodeMCU</h3>
+                        <p>Microcontrolador principal con capacidades WiFi integradas para procesamiento y comunicación.</p>
+                        <ul class="component-specs">
+                            <li>Procesador: 80MHz</li>
+                            <li>Memoria: 4MB Flash</li>
+                            <li>WiFi: 802.11 b/g/n</li>
+                            <li>Pines GPIO: 11</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="component-item">
+                    <div class="component-image">
+                        <img src="images/sensor uv.jpg" alt="Sensor UV ML8511" class="component-img">
+                    </div>
+                    <div class="component-info">
+                        <h3>Sensor UV ML8511</h3>
+                        <p>Sensor analógico especializado para medición de radiación ultravioleta en el rango de 280-390nm.</p>
+                        <ul class="component-specs">
+                            <li>Rango: 0-15 mW/cm²</li>
+                            <li>Salida: Analógica</li>
+                            <li>Precisión: ±1 UV Index</li>
+                            <li>Voltaje: 3.3V - 5V</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="component-item">
+                    <div class="component-image">
+                        <img src="images/DHT11_3.jpeg" alt="Sensor DHT11" class="component-img">
+                    </div>
+                    <div class="component-info">
+                        <h3>Sensor DHT11</h3>
+                        <p>Sensor digital para medición de temperatura y humedad relativa del ambiente.</p>
+                        <ul class="component-specs">
+                            <li>Temperatura: 0-50°C ±2°C</li>
+                            <li>Humedad: 20-90% ±5%</li>
+                            <li>Interfaz: Digital</li>
+                            <li>Muestreo: 1Hz</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="component-item">
+                    <div class="component-image">
+                        <img src="images/imagen led.jpg" alt="Indicadores LED" class="component-img">
+                    </div>
+                    <div class="component-info">
+                        <h3>Indicadores LED</h3>
+                        <p>Sistema de 4 LEDs de colores para indicación visual inmediata de los niveles de riesgo UV.</p>
+                        <ul class="component-specs">
+                            <li>Verde: Bajo (0-2)</li>
+                            <li>Amarillo: Moderado (3-5)</li>
+                            <li>Naranja: Alto (6-7)</li>
+                            <li>Rojo: Extremo (8+)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Especificaciones del Sistema -->
+    <div class="card">
+        <div class="card-header">
+            <i class="fas fa-list-alt"></i>
+            <h2>Especificaciones Técnicas</h2>
+        </div>
+        <div class="card-content">
+            <div class="specs-table">
+                <div class="spec-row">
+                    <div class="spec-name">Rango de Medición UV</div>
+                    <div class="spec-value">0-15 Índice UV</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-name">Precisión UV</div>
+                    <div class="spec-value">±1 Índice UV</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-name">Rango Temperatura</div>
+                    <div class="spec-value">0-50°C</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-name">Rango Humedad</div>
+                    <div class="spec-value">20-90% RH</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-name">Intervalo de Muestreo</div>
+                    <div class="spec-value">10 segundos</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-name">Actualización LCD</div>
+                    <div class="spec-value">3 minutos</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-name">Notificaciones Telegram</div>
+                    <div class="spec-value">3 minutos o cambio de condición</div>
+                </div>
+                <div class="spec-row">
+                    <div class="spec-name">Alimentación</div>
+                    <div class="spec-value">5V DC / USB</div>
+                </div>
+            </div>
+        </div>
+    </div>
+            </section>
+
+            <!-- Sección de Público Objetivo -->
+            <section id="publico" class="section">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-users"></i>
+                        <h2>Público Objetivo</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="audience-grid">
+                            <div class="audience-category">
+                                <div class="audience-icon">
+                                    <i class="fas fa-school"></i>
+                                </div>
+                                <h3>Instituciones Educativas</h3>
+                                <p>Estudiantes y personal docente en actividades al aire libre.</p>
+                            </div>
+                            
+                            <div class="audience-category">
+                                <div class="audience-icon">
+                                    <i class="fas fa-hard-hat"></i>
+                                </div>
+                                <h3>Trabajadores Externos</h3>
+                                <p>Agricultores, constructores y trabajadores en exposición solar continua.</p>
+                            </div>
+                            
+                            <div class="audience-category">
+                                <div class="audience-icon">
+                                    <i class="fas fa-heartbeat"></i>
+                                </div>
+                                <h3>Deportistas</h3>
+                                <p>Personas que realizan actividades deportivas al aire libre.</p>
+                            </div>
+                            
+                            <div class="audience-category">
+                                <div class="audience-icon">
+                                    <i class="fas fa-home"></i>
+                                </div>
+                                <h3>Familias</h3>
+                                <p>Hogares con niños y adultos mayores sensibles al sol.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Beneficios -->
+            <section id="beneficios" class="section">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-star"></i>
+                        <h2>Beneficios del Sistema</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="benefits-grid">
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <div class="benefit-content">
+                                    <h3>Protección de la Salud</h3>
+                                    <p>Reduce el riesgo de cáncer de piel, quemaduras y envejecimiento prematuro.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-bell"></i>
+                                </div>
+                                <div class="benefit-content">
+                                    <h3>Alertas Preventivas</h3>
+                                    <p>Notificaciones proactivas para tomar medidas de protección a tiempo.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-mobile-alt"></i>
+                                </div>
+                                <div class="benefit-content">
+                                    <h3>Acceso Remoto</h3>
+                                    <p>Monitoreo desde cualquier lugar a través de Telegram.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="fas fa-plug"></i>
+                                </div>
+                                <div class="benefit-content">
+                                    <h3>Fácil Instalación</h3>
+                                    <p>Configuración simplificada mediante Access Point.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Pedidos -->
+            <section id="pedidos" class="section">
+                <div class="card">
+                    <div class="card-header">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h2>Solicitar Sistema UV Guard Pro</h2>
+                    </div>
+                    <div class="card-content">
+                        <div class="order-intro">
+                            <p>Complete el formulario para solicitar el sistema UV Guard Pro. Nos pondremos en contacto con usted.</p>
+                        </div>
+
+                        <form id="order-form" class="order-form">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="nombre">Nombre Completo *</label>
+                                    <input type="text" id="nombre" name="nombre" required>
+                                    <span class="error-message" id="nombre-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Correo Electrónico *</label>
+                                    <input type="email" id="email" name="email" required>
+                                    <span class="error-message" id="email-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="telefono">Teléfono *</label>
+                                    <input type="tel" id="telefono" name="telefono" required>
+                                    <span class="error-message" id="telefono-error"></span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="organizacion">Organización/Empresa</label>
+                                    <input type="text" id="organizacion" name="organizacion">
+                                </div>
+
+                                <div class="form-group full-width">
+                                    <label for="tipo-organizacion">Tipo de Organización *</label>
+                                    <select id="tipo-organizacion" name="tipo_organizacion" required>
+                                        <option value="">Seleccione una opción</option>
+                                        <option value="educativa">Institución Educativa</option>
+                                        <option value="empresa">Empresa/Corporación</option>
+                                        <option value="gobierno">Gobierno/Municipio</option>
+                                        <option value="salud">Centro de Salud/Hospital</option>
+                                        <option value="comunidad">Comunidad/Asociación</option>
+                                        <option value="personal">Uso Personal/Familiar</option>
+                                    </select>
+                                    <span class="error-message" id="tipo-organizacion-error"></span>
+                                </div>
+
+                                <div class="form-group full-width">
+                                    <label for="cantidad">Cantidad de Sistemas Requeridos *</label>
+                                    <select id="cantidad" name="cantidad" required>
+                                        <option value="">Seleccione cantidad</option>
+                                        <option value="1">1 Sistema</option>
+                                        <option value="2-5">2-5 Sistemas</option>
+                                        <option value="6-10">6-10 Sistemas</option>
+                                        <option value="11-20">11-20 Sistemas</option>
+                                        <option value="20+">Más de 20 Sistemas</option>
+                                    </select>
+                                    <span class="error-message" id="cantidad-error"></span>
+                                </div>
+
+                                <div class="form-group full-width">
+                                    <label for="mensaje">Mensaje Adicional</label>
+                                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Información adicional sobre su requerimiento..."></textarea>
+                                </div>
+
+                                <div class="form-group full-width">
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="terminos" name="terminos" required>
+                                        <label for="terminos">Acepto los términos y condiciones del servicio *</label>
+                                        <span class="error-message" id="terminos-error"></span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary btn-large">
+                                    <i class="fas fa-paper-plane"></i>
+                                    Enviar Solicitud
+                                </button>
+                                <button type="reset" class="btn btn-secondary">
+                                    <i class="fas fa-redo"></i>
+                                    Limpiar Formulario
+                                </button>
+                            </div>
+                        </form>
+
+                        <div id="form-messages" class="form-messages"></div>
+
+                        <div class="whatsapp-alternative">
+                            <div class="whatsapp-info">
+                                <i class="fab fa-whatsapp"></i>
+                                <div>
+                                    <h3>¿Prefieres contactarnos por WhatsApp?</h3>
+                                    <p>Escríbenos directamente al: <strong>0984001305</strong></p>
+                                    <a href="https://wa.me/593984001305?text=Hola,%20estoy%20interesado%20en%20UV%20Guard%20Pro" 
+                                       class="btn btn-whatsapp" target="_blank">
+                                        <i class="fab fa-whatsapp"></i>
+                                        Contactar por WhatsApp
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <img src="images/logo mahanaym.jpg" alt="Logo MAHANAYM" class="footer-logo-img">
+                        <span>UV Guard Pro</span>
+                    </div>
+                    <p>Sistema de monitoreo UV para prevención del cáncer de piel</p>
+                    <p class="footer-credits">Elaborado por MAHANAYM</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#objetivos">Objetivos</a></li>
+                        <li><a href="#funcionamiento">Funcionamiento</a></li>
+                        <li><a href="#componentes">Componentes</a></li>
+                        <li><a href="#publico">Público Objetivo</a></li>
+                        <li><a href="#beneficios">Beneficios</a></li>
+                        <li><a href="#pedidos">Solicitar</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p><i class="fab fa-whatsapp"></i> 0984001305</p>
+                    <p><i class="fas fa-envelope"></i> info@uvguardpro.ec</p>
+                    <p><i class="fab fa-telegram"></i> @uvguardpro</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 UV Guard Pro - U.E. MAHANAYM. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

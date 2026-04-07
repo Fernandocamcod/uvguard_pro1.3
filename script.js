@@ -205,8 +205,8 @@ Fecha: ${new Date().toLocaleString('es-ES')}
         console.log('📧 Enviando email con params:', templateParams);
 
         const response = await emailjs.send(
-            'service_g4v0dzp',
-            'template_05x5jq2',
+            'service_mcqbjwh',
+            'template_l033pxu',
             templateParams
         );
 

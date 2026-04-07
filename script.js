@@ -111,7 +111,7 @@ function setupOrderForm() {
 
     // Inicializar EmailJS con tu Public Key
     console.log('Inicializando EmailJS...');
-    emailjs.init("vxIYvxr4cGQGVYQ_j");
+    emailjs.init("8ZKul7pUbTDIptvH");
 
     // Validación en tiempo real
     setupFormValidation();
